@@ -1,0 +1,37 @@
+* {
+    padding : 0;
+    margin : 0;
+}
+
+p {
+    text-align: center;
+    font-size: 50px;
+    color: white;
+}
+#humid {
+    text-align: center;
+    font-size: 20px;
+    color: white;
+    
+}
+
+#name {
+    text-align: center;
+    font-size: 20px;
+    color: white;
+
+}
+
+.backgound-img-sunlight {
+    background-image: url(https://media.istockphoto.com/id/1300645794/photo/abstract-weather-concept-sun-in-serene-sky-with-flare-effect.jpg?s=612x612&w=0&k=20&c=b7KiuUMGvICq6FgnjfX_e0eydTWWBN2VVI9g8Jrp3Ag=);
+    height : 100vh;
+    width : 100%;
+    background-size: cover;
+}
+
+.backgound-img-night {
+    background-image: url(https://img.freepik.com/free-vector/night-forest_1308-69877.jpg?semt=ais_hybrid&w=740&q=80);
+    height : 100vh;
+    width : 100%;
+    background-size: cover;
+}
